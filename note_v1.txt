@@ -1,0 +1,4 @@
+Welcom to vim
+Welcom to vim
+appended text
+
